@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crece Digital | Productos que Transforman</title>
+</head>
+<body>
+  <header>
+    <h1>Crece Digital</h1>
+    <p>Descubre nuestros productos digitales</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>🎸 Curso de Bajo Eléctrico</h2>
+      <p>Aprende desde cero con clases prácticas y guía PDF.</p>
+      <a href="https://wa.me/50235928444?text=Hola%2C%20quiero%20mi%20regalo%20digital" target="_blank">Solicita tu clase gratis</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Crece Digital</p>
+  </footer>
+</body>
+</html>
